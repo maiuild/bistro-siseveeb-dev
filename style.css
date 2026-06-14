@@ -1,0 +1,44 @@
+:root {
+    --bg-color: #f8f9fa;
+    --card-bg: #ffffff;
+    --primary-color: #d35400; /* Bistroo oranžikas-pruun */
+    --primary-hover: #a04000;
+    --text-color: #2c3e50;
+    --success-color: #27ae60;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-bistro {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 15px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.card {
+    background: var(--card-bg);
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.product-img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.price-tag {
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 1.1rem;
+}
